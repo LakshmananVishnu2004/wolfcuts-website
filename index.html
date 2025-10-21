@@ -1,85 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WOLF CUTS 2.0</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <header>
-      <h1>WOLF CUTS 2.0</h1>
-      <nav>
-        <a href="#home">Home</a>
-        <a href="#reels">Reels</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
 
-    <main>
-      <section id="home">
-        <h2>Where Every Frame Has a Bite</h2>
-        <a href="https://www.instagram.com/reel/DPbN4S2E1tS/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" id="cta" role="button" style="text-decoration:none;">Watch the Reel</a></section>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WOLF CUTS 2.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-      <section id="reels">
-        <h2>Featured Work</h2>
-        <p>Showcasing the edits that define WOLF CUTS.</p>
-      </section>
+<body>
+  <!-- Intro overlay: smooth SVG reveal + particles -->
+  <div id="intro-overlay" aria-hidden="false">
+    <button id="skip-intro" class="intro-skip" aria-label="Skip intro">Skip</button>
 
-      <section id="about">
-        <h2>About the Creator</h2>
-        <p>WOLF CUTS is a creative brand driven by cinematic storytelling and instinctive rhythm.</p>
-      </section>
+    <div class="intro-center">
+      <!-- SVG wordmark; CSS will animate the mask/reveal and shimmer -->
+      <svg class="intro-logo" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMid meet" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="rgba(255,255,255,0)" />
+            <stop offset="50%" stop-color="rgba(255,255,255,0.9)" />
+            <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+          </linearGradient>
+          <mask id="reveal-mask">
+            <rect x="0" y="0" width="0" height="200" fill="#fff" class="mask-rect" />
+          </mask>
+        </defs>
 
-      <section id="contact">
-        <h2>Contact</h2>
-        <form id="signup-form">
-          <input type="email" placeholder="Your email" required>
-          <button type="submit">Send Message</button>
-        </form>
-        <p id="signup-success" style="display:none;">Message sent successfully!</p>
-      </section>
-    </main>
+        <rect fill="transparent" width="1200" height="200"></rect>
+        <text x="50%" y="60%" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="92"
+          fill="#ffffff" mask="url(#reveal-mask)">WOLF CUTS</text>
 
-    <section id="products">
-  <h2>Top Picks You’ll Love</h2>
-  <p>Exclusive affiliate products. Buying products from my affiliate link helps me to earn some specific percentage of commission for me!</p>
-  <div class="products">
-    <div class="product-card">
-      <img src="images/sandisk.jpg" alt="Headphones">
-      <div class="product-info">
-        <h3>SanDisk Extreme Portable SSD, 1TB, Royal Blue, Upto 1050MB/s R & 1000MB/s W, IP65, 3Meter Drop Resistance, HW Protection, 5 Y Warranty</h3>
-        <p>At the best Price</p>
-        <a href="https://www.amazon.in/dp/B0F63CGD8B?social_share=cm_sw_r_cso_wa_apan_dp_XXGW6JY82EDJSGR483HZ&titleSource=true&th=1&linkCode=ll1&tag=wolfcuts2-21&linkId=71229fe09602970abcb81696b389a415&language=en_IN&ref_=as_li_ss_tl" target="_blank">Buy Now</a>
-      </div>
-    </div>
+        <!-- subtle stroke for depth (revealed with mask as well) -->
+        <text x="50%" y="60%" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="92"
+          fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2">WOLF CUTS</text>
 
-    <div class="product-card">
-      <img src="images/crocs.jpg" alt="LED Light Kit">
-      <div class="product-info">
-        <h3>SVAAR Men's Lightweight Classic Clogs || Sandals with Adjustable Back Strap for Men</h3>
-        <p>At the Lowest Price.</p>
-        <a href="https://www.amazon.in/dp/B0BKGR8TFK?social_share=cm_sw_r_cso_wa_apan_dp_NCWW6DAARDA5DZ01NNCW&titleSource=true&th=1&psc=1&linkCode=ll1&tag=wolfcuts2-21&linkId=a74d9577ad14b908a78ee790a142de75&language=en_IN&ref_=as_li_ss_tl" target="_blank">Check It Out</a>
-      </div>
-    </div>
+        <!-- moving shine overlay -->
+        <rect class="logo-shine" x="-400" y="0" width="400" height="200" fill="url(#shine)" opacity="0.0"></rect>
+      </svg>
 
-    <div class="product-card">
-      <img src="images/soap.jpg" alt="Video Editing Software">
-      <div class="product-info">
-        <h3>GHAR SOAPS Kojic Acid 2% Soap with Niacinamide | For Pigmentation, Sun damage, Brightening Underarm & Reduces Dark Spot | Soap for Men & Women | Suitable for All Skin Types |(Pack of 2)</h3>
-        <p>Invest on your skin's health.</p>
-        <a href="https://www.amazon.in/dp/B0CXQVL896?social_share=cm_sw_r_cso_wa_apan_dp_ETG63RWYBC365ZWDHRTC&titleSource=true&th=1&linkCode=ll1&tag=wolfcuts2-21&linkId=50ee53ff05d72c0c16d8bd9623894277&language=en_IN&ref_=as_li_ss_tl" target="_blank">Learn More</a>
-      </div>
+      <div class="particles" aria-hidden="true"></div>
     </div>
   </div>
-</section>
+  <header>
+    <h1>WOLF CUTS 2.0</h1>
+    <!-- mobile hamburger button -->
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="main-nav">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#reels">Reels</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Where Every Frame Has a Bite</h2>
+      <div class="hero-ctas">
+        <a href="https://www.instagram.com/reel/DPbN4S2E1tS/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" id="cta"
+          role="button" style="text-decoration:none;">Watch the Reel</a>
+        <a href="#products" id="view-products" role="button" style="text-decoration:none;">View Products</a>
+      </div>
+    </section>
+    <section id="reels">
+      <h2>Featured Work</h2>
+      <p>Multifandom Edits : Showcasing a variety of high-quality edits spanning popular fandoms, with a strong focus on
+        Marvel. These action-packed and emotionally driven reels have engaged and entertained a global fanbase.
+
+        Viral Reels : Achieved nearly 2 million reel views by combining dynamic editing techniques with compelling
+        storytelling, making each video a unique experience.
+
+        Creative Branding: Developed a distinctive visual style with sharp fonts and iconic logos that resonate with
+        fans and enhance the channel’s professional look.
+
+        Collaborative Projects : Participated in community collaborations and special fandom campaigns, elevating the
+        channel’s presence and creating impactful content..</p>
+    </section>
+
+    <section id="about">
+      <h2>About the Creator</h2>
+      <p>This channel is driven by a love for storytelling and a commitment to create content that resonates with fans
+        worldwide. Whether through powerful action sequences or emotional character moments, every edit is crafted to
+        entertain and inspire. Join the journey and be part of a growing family of fellow fans who appreciate creativity
+        with a punch.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Mail : wolfcuts2point0@gmail.com</p>
+      <a href="mailto:wolfcuts2point0@gmail.com" id="contact-mail" aria-label="wolfcuts2point0@gmail.com">
+        <img src="images/mail.jpg" alt="Email" class="contact-icon">
+      </a>
+    </section>
+  </main>
+
+  <section id="products">
+    <h2>Top Picks You’ll Love</h2>
+    <p>Exclusive affiliate products. Buying products from my affiliate link helps me to earn some specific percentage of
+      commission for me!</p>
+
+    <!-- Headphones section -->
+    <section id="headphones">
+      <h2>Headphones</h2>
+
+      <h3>Here are some best headphone on amazon.</h3>
+      <p>Curated audio gear for creators and listeners.</p>
+      <div class="products">
+        <div class="product-card">
+          <img src="images/IEM.jpg" alt="Headphone A">
+          <div class="product-info">
+            <h3>Studio Pro X Wireless Headphones</h3>
+            <p>For best sound quality.</p>
+            <a
+              href="https://www.amazon.in/Earphones-Headphones-Microphone-Monitors-Musicians/dp/B09CG541HT?crid=1RYCV5VN62IA2&dib=eyJ2IjoiMSJ9.L7Ykn0r2MUmmxBwsbqps19mDqJewmDxyCCG6HM6RXseaotXF5ejDqggh38FkPsJPbrK8mkqbnTjaytuL8UXuxZ-Zf6UV6JIDY0dmlV0ZKBGKE4TMJV9MNKSIatFGolGQ_0QkM9P6gCz2RH2tehzKGMZC9jIIP9bNOm4dtfkEAXxBApLVbmzb1TOhoEfn0kRHDeckC0YGZjDBOH27RLF1kkr17zraxT94aDZiapODrj4.vagSqPB4q2wtZbtB4eKVEtmtKwTsKhCWq-tPyGqBLLg&dib_tag=se&keywords=IEM&qid=1761055530&sprefix=iem%2Caps%2C282&sr=8-3&th=1&linkCode=ll1&tag=wolfcuts2-21&linkId=4caa880c60c155f62607b109c8e5c4bc&language=en_IN&ref_=as_li_ss_tl">View on amazon</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="images/oneplus.jpg" alt="Headphone B">
+          <div class="product-info">
+            <h3>OnePlus Nord Buds 2r TWS</h3>
+            <p>Active noise cancellation for focus.</p>
+            <a href="https://www.amazon.in/OnePlus-Wireless-Earbuds-Drivers-Playback/dp/B0C8JB3G5W?crid=1SRX7BP44T431&dib=eyJ2IjoiMSJ9.mVwCoZzkU-CZuPchv3iVbYJB_xndEI8-BKtFeTVQZfjdEgdnYinWdgkzcvcH5YvZCPYaJUeF0cSAmXYcqHKgH9RrteIih39tQwVQmv-rj9JL94gCky_MEwb3kgPP-F711nTzMgEnj07U_tywZ0UbxvVKcwgxQvW7---Z6zC5Iq5rxG9lWp2VcqPWs8BFQsu2YG7v_Ln7EZGYPYujsfLuH9s1sctrDj2AebF0DcY1Kn0.7IzhOesElFztTOSks0el7EDDb3AWM9drPjByfQpgzGc&dib_tag=se&keywords=one%2Bplus3%2Bearbuds&nsdOptOutParam=true&qid=1761057357&sprefix=one%2Caps%2C344&sr=8-4&th=1&linkCode=ll1&tag=wolfcuts2-21&linkId=7d9039b72a131e90f074ce8d26d8245c&language=en_IN&ref_=as_li_ss_tl">View on amazon</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="images/neckband.jpg" alt="Headphone C">
+          <div class="product-info">
+            <h3>OnePlus Bullets Z2 Bluetooth Wireless</h3>
+            <p>Compact, durable, and great for on-the-go.</p>
+            <a href="https://www.amazon.in/Oneplus-Bluetooth-Wireless-Earphones-Bombastic/dp/B09TVVGXWS?crid=1SRX7BP44T431&dib=eyJ2IjoiMSJ9.mVwCoZzkU-CZuPchv3iVbYJB_xndEI8-BKtFeTVQZfjdEgdnYinWdgkzcvcH5YvZCPYaJUeF0cSAmXYcqHKgH9RrteIih39tQwVQmv-rj9JL94gCky_MEwb3kgPP-F711nTzMgEnj07U_tywZ0UbxvVKcwgxQvW7---Z6zC5Iq5rxG9lWp2VcqPWs8BFQsu2YG7v_Ln7EZGYPYujsfLuH9s1sctrDj2AebF0DcY1Kn0.7IzhOesElFztTOSks0el7EDDb3AWM9drPjByfQpgzGc&dib_tag=se&keywords=one%2Bplus3%2Bearbuds&nsdOptOutParam=true&qid=1761057357&sprefix=one%2Caps%2C344&sr=8-7&th=1&linkCode=ll1&tag=wolfcuts2-21&linkId=e89e1061d56814abeed4057c4a373e12&language=en_IN&ref_=as_li_ss_tl">Buy now on amazon</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
 
-    <footer>
-      <p>© 2025 WOLF CUTS. All rights reserved.</p>
-    </footer>
 
-    <script src="script.js"></script>
-  </body>
+
+    <div class="products">
+      <div class="product-card">
+        <img src="images/sandisk.jpg" alt="Headphones">
+        <div class="product-info">
+          <h3>SanDisk Extreme Portable SSD, 1TB, Royal Blue, Upto 1050MB/s R & 1000MB/s W, IP65, 3Meter Drop Resistance,
+            HW Protection, 5 Y Warranty</h3>
+          <p>At the best Price</p>
+          <a href="https://www.amazon.in/dp/B0F63CGD8B?social_share=cm_sw_r_cso_wa_apan_dp_XXGW6JY82EDJSGR483HZ&titleSource=true&th=1&linkCode=ll1&tag=wolfcuts2-21&linkId=71229fe09602970abcb81696b389a415&language=en_IN&ref_=as_li_ss_tl"
+            target="_blank">Buy Now</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/crocs.jpg" alt="LED Light Kit">
+        <div class="product-info">
+          <h3>SVAAR Men's Lightweight Classic Clogs || Sandals with Adjustable Back Strap for Men</h3>
+          <p>At the Lowest Price.</p>
+          <a href="https://www.amazon.in/dp/B0BKGR8TFK?social_share=cm_sw_r_cso_wa_apan_dp_NCWW6DAARDA5DZ01NNCW&titleSource=true&th=1&psc=1&linkCode=ll1&tag=wolfcuts2-21&linkId=a74d9577ad14b908a78ee790a142de75&language=en_IN&ref_=as_li_ss_tl"
+            target="_blank">Check It Out</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/soap.jpg" alt="Video Editing Software">
+        <div class="product-info">
+          <h3>GHAR SOAPS Kojic Acid 2% Soap with Niacinamide | For Pigmentation, Sun damage, Brightening Underarm &
+            Reduces Dark Spot | Soap for Men & Women | Suitable for All Skin Types |(Pack of 2)</h3>
+          <p>Invest on your skin's health.</p>
+          <a href="https://www.amazon.in/dp/B0CXQVL896?social_share=cm_sw_r_cso_wa_apan_dp_ETG63RWYBC365ZWDHRTC&titleSource=true&th=1&linkCode=ll1&tag=wolfcuts2-21&linkId=50ee53ff05d72c0c16d8bd9623894277&language=en_IN&ref_=as_li_ss_tl"
+            target="_blank">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <footer>
+    <p>© 2025 WOLF CUTS. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
 </html>
